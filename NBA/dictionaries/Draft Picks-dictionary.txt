@@ -1,0 +1,42 @@
+🧾 Data Dictionary — Draft Pick History
+🔑 Identifiers & Draft Context
+
+season
+Draft year.
+Represents the year in which the NBA Draft took place.
+
+lg
+League in which the draft occurred (NBA, ABA, BAA).
+
+round
+Draft round number.
+Typical values:
+
+1 → First Round
+
+2 → Second Round
+
+pick
+Overall pick number in the draft.
+
+🏀 Player Information
+
+player
+Full name of the drafted player.
+
+player_id
+Unique identifier assigned to the player.
+Used to join with other player-level datasets (advanced stats, All-Star selections, etc.).
+
+
+🏫 Background Information
+
+college
+College or institution the player attended prior to the draft.
+May be empty for:
+
+International players
+
+Players drafted from high school
+
+Other leagues

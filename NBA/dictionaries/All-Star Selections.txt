@@ -1,0 +1,36 @@
+🧾 Data Dictionary — All-Star Selections
+🔑 Identifiers & Metadata
+
+player
+Full name of the player selected for the All-Star Game.
+
+player_id
+Unique identifier assigned to the player.
+Useful as a primary key to join with other player-based datasets.
+
+team
+All-Star team designation.
+In modern NBA seasons, this typically represents the conference (East or West).
+In historical contexts, it may represent alternative groupings depending on league rules.
+
+season
+Season year of the All-Star selection.
+Example: 2024 corresponds to the 2023–24 NBA season.
+
+lg
+League in which the All-Star Game took place (e.g., NBA, ABA, BAA).
+
+replaced
+Indicator showing whether the player was selected as a replacement.
+Common reasons include injuries or withdrawals of originally selected players.
+
+TRUE → Player was an injury/roster replacement
+
+FALSE → Player was an original selection
+
+
+🧠 Analytical Note
+
+A player can appear multiple times across seasons, but only once per season.
+
+All-Star selections are contextual accolades, not performance metrics.
