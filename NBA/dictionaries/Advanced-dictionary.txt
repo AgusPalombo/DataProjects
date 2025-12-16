@@ -1,0 +1,126 @@
+DATASET: Advanced Player Statistics (Advanced.csv)
+GRANULARITY: Player – Season – Team
+SOURCE STYLE: Basketball-Reference Advanced Stats
+
+--------------------------------------------------
+IDENTIFIERS & METADATA
+--------------------------------------------------
+season
+Season year (e.g. 2024 represents the 2023–24 NBA season)
+
+lg
+League (NBA, ABA, BAA)
+
+player
+Player full name
+
+player_id
+Unique player identifier
+
+age
+Player age on February 1st of the season
+
+team
+Team abbreviation
+
+pos
+Player position (G, F, C, or hybrid positions)
+
+--------------------------------------------------
+GAMES & PLAYING TIME
+--------------------------------------------------
+g
+Games played
+
+gs
+Games started
+
+mp
+Total minutes played
+
+--------------------------------------------------
+EFFICIENCY & SHOOTING PROFILE
+--------------------------------------------------
+per
+Player Efficiency Rating; pace-adjusted per-minute productivity metric
+
+ts_percent
+True Shooting Percentage
+
+x3p_ar
+Three-Point Attempt Rate (3PA / FGA)
+
+f_tr
+Free Throw Rate (FTA / FGA)
+
+--------------------------------------------------
+REBOUNDING PERCENTAGES
+--------------------------------------------------
+orb_percent
+Offensive Rebound Percentage
+
+drb_percent
+Defensive Rebound Percentage
+
+trb_percent
+Total Rebound Percentage
+
+--------------------------------------------------
+PLAYMAKING, DEFENSE & USAGE
+--------------------------------------------------
+ast_percent
+Assist Percentage
+
+stl_percent
+Steal Percentage
+
+blk_percent
+Block Percentage
+
+tov_percent
+Turnover Percentage
+
+usg_percent
+Usage Percentage; percentage of team plays used while on court
+
+--------------------------------------------------
+WIN SHARES
+--------------------------------------------------
+ows
+Offensive Win Shares
+
+dws
+Defensive Win Shares
+
+ws
+Total Win Shares
+
+ws_48
+Win Shares per 48 minutes
+
+--------------------------------------------------
+BOX PLUS/MINUS METRICS
+--------------------------------------------------
+obpm
+Offensive Box Plus/Minus
+
+dbpm
+Defensive Box Plus/Minus
+
+bpm
+Box Plus/Minus; overall impact per 100 possessions
+
+--------------------------------------------------
+VALUE METRIC
+--------------------------------------------------
+vorp
+Value Over Replacement Player
+
+--------------------------------------------------
+NOTES
+--------------------------------------------------
+- A player may appear multiple times in the same season if traded
+- All percentage metrics are possession-based
+- PER, BPM and VORP are pace-adjusted
+- ws_48 allows cross-era comparison
+- x3p_ar and f_tr describe offensive shot profile
